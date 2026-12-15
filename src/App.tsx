@@ -26,12 +26,12 @@ import {
 import { motion, useScroll, useSpring } from 'motion/react';
 
 const TECH_STACK = [
-  "Analista de Dados", 
+  "Analista de Dados",
+  "Google Apps Script / AppsSheet",
   "Looker Studio e BI", 
   "Python Expert", 
   "SQL Specialist", 
-  "Automação de Processos", 
-  "Google Apps Script / AppsSheet"
+  "Automação de Processos"
 ];
 
 const SKILLS = [
