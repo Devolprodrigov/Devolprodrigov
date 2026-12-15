@@ -27,7 +27,7 @@ import { motion, useScroll, useSpring } from 'motion/react';
 
 const TECH_STACK = [
   "Analista de Dados",
-  "Google Apps Script / AppsSheet",
+  "Google Apps Script / AppSheet",
   "Looker Studio e BI", 
   "Python Expert", 
   "SQL Specialist", 
@@ -44,10 +44,8 @@ const SKILLS = [
   { name: 'RPA / Automação', level: 94, icon: <Workflow className="w-5 h-5" /> },
   { name: 'AI Solutions', level: 90, icon: <Bot className="w-5 h-5" /> },
   { name: 'Firebase', level: 80, icon: <BarChart3 className="w-5 h-5" /> },
-  { name: 'TypeScript)', level: 95, icon: <Code className="w-5 h-5" /> },
-  { name: 'SQL Server', level: 80, icon: <Database className="w-5 h-5" /> },
-  { name: 'Looker Studio', level: 95, icon: <Layout className="w-5 h-5" /> },
-  { name: 'React', level: 90, icon: <Code className="w-5 h-5" /> }, // Sugestão
+  { name: 'TypeScript', level: 95, icon: <Code className="w-5 h-5" /> },
+  { name: 'React', level: 90, icon: <Code className="w-5 h-5" /> },
   { name: 'Google Apps Script', level: 92, icon: <Terminal className="w-5 h-5" /> },
   { name: 'AppSheet & Firebase', level: 88, icon: <Cpu className="w-5 h-5" /> }, // Sugestão
   { name: 'Automação & APIs', level: 94, icon: <Workflow className="w-5 h-5" /> },
@@ -140,76 +138,58 @@ const EDUCATION = [
 
 const PROJECTS = [
   {
-    title: "SST 4.0 Dashboard",
-    desc: "Painel de controle preditivo que unifica dados de segurança, treinamentos e riscos em tempo real.",
-    tech: ["Power BI", "DAX", "SQL"],
-    color: "from-blue-600 to-indigo-500",
-    isNew: true,
-    githubUrl: "https://github.com/Devolprodrigov",
-    liveUrl: "#"
-  },
-  {
-    title: "SeaTalk Enterprise Bot",
-    desc: "Sistema de automação que dispara relatórios executivos via SeaTalk baseado em triggers de performance.",
-    tech: ["Apps Script", "Webhook API", "JSON"],
-    color: "from-orange-500 to-rose-400",
-    githubUrl: "https://github.com/Devolprodrigov",
-    liveUrl: "#"
-  },
-  {
-    title: "Mobile HSE Auditor",
-    desc: "Aplicativo personalizado para checklist de campo, eliminando papel e gerando reports imediatos.",
-    tech: ["AppSheet", "BigQuery", "UX"],
-    color: "from-emerald-500 to-teal-400",
-    githubUrl: "https://github.com/Devolprodrigov",
-    liveUrl: "#"
-  },
-  {
-    title: "ERP Industrial(Reciclagem)",
-    desc: "Solução industrial completa desenvolvida com React, Tailwind CSS e Firebase para gestão de resíduos, controle de estoque, emissão de NF-e e relatórios financeiros automatizados.",
-    tech: ["React",  "Firebase", "Tailwind", "CSS", "SEFAZ", "API", "BigQuery", "UX"],
-    color: "from-emerald-500 to-teal-400",
-    githubUrl: "https://github.com/Devolprodrigov",
-    liveUrl: "#"
-  },
-  {
-    title: "ETL Predictive Pipeline",
-    desc: "Pipeline de dados que identifica tendências e gargalos logísticos antes que impactem a operação.",
-    tech: ["Python", "Pandas", "SQL"],
-    color: "from-violet-600 to-fuchsia-500",
-    githubUrl: "https://github.com/Devolprodrigov",
-    liveUrl: "#"
-  }
-];
-
-const GITHUB_REPOS = [
-  {
-    name: "Beauty Sabrina",
-    desc: "Plataforma de revenda oficial focada em estética e beleza, com checkout otimizado para conversão via WhatsApp.",
-    url: "https://devolprodrigov.github.io/beauty-sabrina/",
-    tech: "React / Vercel",
-    image: "image/sabrina.png" 
+    name: "RRV SafeTech",
+    category: "SaaS · Segurança do Trabalho",
+    description: "Plataforma voltada à gestão de Segurança e Saúde do Trabalho, organização de processos e controle documental.",
+    url: "https://rrvsafetech.vercel.app/",
+    technologies: ["SaaS", "SST", "Gestão", "Automação"],
+    gradient: "from-blue-500 to-indigo-600",
+    featured: true
   },
   {
     name: "Adriana Reciclagem",
-    desc: "Solução industrial para gestão de resíduos, com dashboard completo de controle financeiro e IA Insights.",
+    category: "ERP · Gestão empresarial",
+    description: "Sistema para apoiar a gestão de uma operação de reciclagem, reunindo informações administrativas, operacionais e financeiras.",
     url: "https://adriana-reciclagem.vercel.app/",
-    tech: "React / Firebase",
-    image: "image/adriana.png"
+    technologies: ["ERP", "Gestão", "Reciclagem", "Dados"],
+    gradient: "from-emerald-500 to-teal-600",
+    featured: true
   },
   {
-    name: "Rabia Perfumes",
-    desc: "Catálogo premium de fragrâncias exclusivas (Árabes e Importados) com design de luxo e navegação fluida.",
+    name: "Nexo Executivo",
+    category: "BI · Inteligência de dados",
+    description: "Dashboard executivo para visualização de indicadores, acompanhamento de resultados e apoio à tomada de decisão.",
+    url: "https://dash-ia-kappa.vercel.app/",
+    technologies: ["BI", "Dashboard", "Analytics", "IA"],
+    gradient: "from-violet-500 to-fuchsia-600",
+    featured: true
+  },
+  {
+    name: "Auditoria NRs",
+    category: "SST · Auditoria e conformidade",
+    description: "Aplicação direcionada à auditoria de Normas Regulamentadoras e ao apoio ao acompanhamento de requisitos de Segurança do Trabalho.",
+    url: "https://auditorianrs.vercel.app/",
+    technologies: ["SST", "Auditoria", "Compliance"],
+    gradient: "from-cyan-500 to-blue-600",
+    featured: false
+  },
+  {
+    name: "Magia Beauty",
+    category: "E-commerce · Beleza",
+    description: "Experiência digital para apresentação e comercialização de produtos do segmento de beleza.",
+    url: "https://beauty-magia.vercel.app/",
+    technologies: ["E-commerce", "Catálogo", "Web"],
+    gradient: "from-pink-500 to-purple-600",
+    featured: false
+  },
+  {
+    name: "Rábia Parfum",
+    category: "E-commerce · Perfumaria",
+    description: "Vitrine digital de perfumaria com apresentação de fragrâncias e experiência de navegação voltada ao comércio online.",
     url: "https://rabia-perfumes-k1nh.vercel.app/",
-    tech: "Framer Motion / Tailwind",
-    image: "image/perfume.png"
-  },
-  {
-    name: "App Data Automation",
-    desc: "Scripts avançados de integração e limpeza de dados industriais para automação de processos.",
-    url: "https://github.com/Devolprodrigov",
-    tech: "Python / SQL",
-    image: "image/safety.jpg"
+    technologies: ["E-commerce", "Catálogo", "Web"],
+    gradient: "from-amber-500 to-rose-600",
+    featured: false
   }
 ];
 
@@ -510,70 +490,81 @@ export default function App() {
 
       <section id="projetos" className="py-32 px-6">
         <div className="max-w-7xl mx-auto">
-          <SectionTitle subtitle="Execução">Projetos de Impacto</SectionTitle>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-            {PROJECTS.map((p, i) => (
-              <motion.div
-                key={i}
-                className="group relative h-[250px] rounded-[32px] overflow-hidden border border-white/5"
+          <SectionTitle subtitle="Projetos em produção">Soluções Desenvolvidas</SectionTitle>
+          <p className="text-slate-400 max-w-2xl -mt-10 mb-12 leading-relaxed">
+            Uma seleção de aplicações e plataformas que desenvolvi para resolver desafios reais de gestão,
+            segurança do trabalho, comércio digital e inteligência de dados. Acesse as demonstrações publicadas.
+          </p>
+
+          <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
+            {PROJECTS.map((project, i) => (
+              <motion.article
+                key={project.name}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.06 }}
+                className="group relative min-h-[330px] rounded-[28px] overflow-hidden border border-white/10 bg-white/[0.03] hover:border-blue-500/40 hover:bg-white/[0.05] transition-all"
               >
-                <div className={`absolute inset-0 bg-gradient-to-br ${p.color} opacity-20 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none`} />
-                <div className="relative h-full p-6 flex flex-col justify-end bg-gradient-to-t from-[#020617] via-[#020617]/80 to-transparent">
-                  <div className="flex flex-wrap gap-1 mb-4">
-                    {p.tech.map(t => (
-                      <span key={t} className="text-[7px] font-black uppercase tracking-widest bg-white/10 text-white px-2 py-0.5 rounded-md backdrop-blur-md">
-                        {t}
+                <div className={`absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r ${project.gradient}`} />
+                <div className={`absolute -right-16 -top-16 w-48 h-48 rounded-full bg-gradient-to-br ${project.gradient} opacity-[0.12] blur-3xl group-hover:opacity-25 transition-opacity`} />
+                <div className="relative h-full p-7 flex flex-col">
+                  <div className="flex items-center justify-between gap-3 mb-8">
+                    <span className="text-[9px] font-black uppercase tracking-[0.18em] text-blue-300 bg-blue-500/10 border border-blue-500/20 rounded-full px-3 py-2">
+                      {project.category}
+                    </span>
+                    <span className="flex items-center gap-1.5 text-[9px] uppercase tracking-widest text-emerald-400 font-bold shrink-0">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" /> Online
+                    </span>
+                  </div>
+
+                  <div className="flex-1">
+                    <h3 className="text-2xl font-black text-white mb-3 group-hover:text-blue-300 transition-colors">
+                      {project.name}
+                    </h3>
+                    <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                      {project.description}
+                    </p>
+                  </div>
+
+                  <div className="flex flex-wrap gap-2 mb-7">
+                    {project.technologies.map((technology) => (
+                      <span key={technology} className="text-[9px] font-bold uppercase tracking-wider bg-white/5 border border-white/10 text-slate-300 px-2.5 py-1.5 rounded-lg">
+                        {technology}
                       </span>
                     ))}
                   </div>
-                  <h3 className="text-xl font-black text-white mb-2 group-hover:translate-x-1 transition-transform duration-500">
-                    {p.title}
-                  </h3>
-                  <p className="text-[10px] text-slate-400 mb-2 line-clamp-2">
-                    {p.desc}
-                  </p>
+
+                  <a
+                    href={project.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Abrir demonstração de ${project.name} em nova aba`}
+                    className="inline-flex items-center justify-center gap-3 w-full px-5 py-4 rounded-xl bg-blue-600/90 hover:bg-blue-500 text-white text-[10px] font-black uppercase tracking-[0.18em] transition-all group-hover:shadow-lg group-hover:shadow-blue-600/20"
+                  >
+                    Ver demonstração <ExternalLink className="w-4 h-4" />
+                  </a>
                 </div>
-              </motion.div>
+              </motion.article>
             ))}
           </div>
 
-          <div className="mt-24 p-12 rounded-[40px] bg-white/[0.01] border border-white/5">
-            <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
-              <div>
-                <SectionTitle subtitle="Open Source">Repositórios GitHub</SectionTitle>
-                <div className="text-slate-500 text-sm max-w-md -mt-8 font-mono">
-                  {'//'} Explore outros projetos técnicos e scripts de automação.
-                </div>
-              </div>
-              <motion.a 
-                href="https://github.com/Devolprodrigov"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center gap-3 px-6 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-blue-500 transition-all text-xs font-black uppercase tracking-widest text-white mb-4"
-              >
-                Ver Perfil Completo <ExternalLink className="w-4 h-4 text-blue-500" />
-              </motion.a>
+          <div className="mt-16 flex flex-col md:flex-row items-center justify-between gap-6 p-8 md:p-10 rounded-[28px] bg-white/[0.02] border border-white/10">
+            <div>
+              <span className="text-blue-400 text-[10px] font-black uppercase tracking-[0.25em]">Open source</span>
+              <h3 className="text-2xl font-black text-white mt-2 mb-2">Conheça meu código</h3>
+              <p className="text-sm text-slate-400">Acesse meu perfil para explorar repositórios e outros projetos técnicos.</p>
             </div>
-
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-              {GITHUB_REPOS.map((repo, i) => (
-                <motion.a
-                  key={i}
-                  href={repo.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="overflow-hidden rounded-2xl bg-white/5 border border-white/5 hover:border-blue-500/30 hover:bg-white/10 transition-all group"
-                >
-                  <div className="h-40 overflow-hidden relative border-b border-white/5">
-                    <img src={repo.image} alt={repo.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-                    <div className="p-6">
-                      <h4 className="text-sm font-black text-white group-hover:text-blue-400 transition-colors">{repo.name}</h4>
-                      <p className="text-[10px] text-slate-500 leading-relaxed mb-4">{repo.desc}</p>
-                    </div>
-                  </div>
-                </motion.a>
-              ))}
-            </div>
+            <motion.a
+              href="https://github.com/Devolprodrigov"
+              target="_blank"
+              rel="noopener noreferrer"
+              whileHover={{ scale: 1.04 }}
+              whileTap={{ scale: 0.97 }}
+              className="inline-flex items-center gap-3 px-6 py-4 rounded-xl bg-white/5 border border-white/10 hover:border-blue-500/50 hover:bg-blue-500/10 transition-all text-xs font-black uppercase tracking-widest text-white shrink-0"
+            >
+              <Github className="w-4 h-4" /> Ver GitHub <ExternalLink className="w-4 h-4 text-blue-400" />
+            </motion.a>
           </div>
         </div>
       </section>
@@ -589,7 +580,7 @@ export default function App() {
           <div className="p-12">
             <div className="grid lg:grid-cols-2 gap-16">
               <div>
-                <h3 className="text-4xl font-black text-white mb-6">BORAVENCER<span className="text-blue-500">?</span></h3>
+                <h3 className="text-4xl font-black text-white mb-6">VAMOS CONVERSAR<span className="text-blue-500">?</span></h3>
                 <div className="space-y-4">
                   {[
                     { label: 'E-mail', val: 'rodrigovieiradev@outlook.com', href: 'mailto:rodrigovieiradev@outlook.com' },
